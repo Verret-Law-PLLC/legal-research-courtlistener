@@ -5,7 +5,7 @@ description: "Legal research and briefing sourced from CourtListener (case law) 
 
 # Legal Research — CourtListener + Texas Statutes
 
-Research a legal question and produce a briefing in which every case authority comes from the CourtListener MCP, every Texas statutory or constitutional provision comes from the Texas Legislature's official statutes service (statutes.capitol.texas.gov), both sides of the question are argued, and every cited source is linked.
+Research a legal question and produce a briefing in which every case authority comes from the CourtListener MCP, every Texas statutory or constitutional provision comes from the Texas Legislature's online statutes service (statutes.capitol.texas.gov), both sides of the question are argued, and every cited source is linked.
 
 ## Parameters
 
@@ -217,7 +217,7 @@ Use this structure unless the user asks for another:
 6. **Contrary Arguments** — the strongest version of the other side, with its authority, written as opposing counsel would write it. Not a strawman.
 7. **Response to Contrary Arguments** — how each is distinguished or answered, and where it cannot be.
 8. **Assessment** — a candid view of which side is stronger and why, and the main risk. When `briefs` is on, add a **What the Parties Argued** subsection: for each case whose briefs were read, how each side framed the issue, which arguments won or lost, and any preservation lessons. Cite briefs as `Appellant's Br. at 12` or `State's Br. at 8`, linked to the brief's SearchMedia URL.
-9. **Research Limits** — the parameters used (scope, depth, and in `deep` mode the rounds run and whether the loop stopped on saturation, the round cap, or the budget); CourtListener requests spent; briefs read and briefs that couldn't be retrieved; courts and date ranges searched; statutes pulled and the version or date used; anything neither source could supply (rule text, citator treatment, pre-2004 statutory versions, unverified statutory text, unavailable opinions); and propositions that still need verification elsewhere.
+9. **Research Limits** — a note that statutory text was taken from the Texas Legislature's online statutes service, which the Legislature says is not intended to replace the official versions; the parameters used (scope, depth, and in `deep` mode the rounds run and whether the loop stopped on saturation, the round cap, or the budget); CourtListener requests spent; briefs read and briefs that couldn't be retrieved; courts and date ranges searched; statutes pulled and the version or date used; anything neither source could supply (rule text, citator treatment, pre-2004 statutory versions, unverified statutory text, unavailable opinions); and propositions that still need verification elsewhere.
 10. **Table of Authorities** — every source cited, with link.
 
 The contrary section must carry real weight. If the user's position is the weaker one, say so plainly.
